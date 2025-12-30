@@ -1,0 +1,1 @@
+Repository containing README.md from the best demo paper at EMNLP 2024 - OpenOmni: A Collaborative Open Source Tool for Building Future-Ready Multimodal Conversational Agents
